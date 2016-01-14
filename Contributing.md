@@ -8,6 +8,7 @@ Soo, you want to contribute? it's easy if you follow these easy steps!;
 * If you are making an alternative mapping please place "altN" on the end of your file name where N is the number your mapping is.
 * Also, If possible append the controller the mapping was designed for (see below\:)
 
+###  Support Models
 * SteelSeries Stratus = SS
 * SteelSeries Stratus XL = SX
 * SteelSeries Stratus Nimbus = SN
