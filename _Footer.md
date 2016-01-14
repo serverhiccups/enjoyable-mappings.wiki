@@ -1,0 +1,2 @@
+enjoyable-mappings is a collection of mappings for the software Enjoyable.
+enjoyable-mappings was created by [hiccup01](www.hiccup01.com) and maintained by [hiccup01](www.hiccup01.com) and the [Scratch Community](https://scratch.mit.edu).
