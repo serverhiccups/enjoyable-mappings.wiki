@@ -1,5 +1,3 @@
-# Contributing
-
 Soo, you want to contribute? it's easy if you follow these easy steps!;
 1. Make sure the file name of your mapping is all lowercase and the name for your enjoyable isn't confusing for anybody who might be using it.
 2. Commit your mapping to the folder "mappings"
