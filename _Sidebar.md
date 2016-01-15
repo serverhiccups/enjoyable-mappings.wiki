@@ -1,5 +1,6 @@
 [Home](Home)  
 [Contributing](Contributing)  
 [Map Info](Map Info)  
+[Supported Models](Supported Models)
 [![Gitter](https://badges.gitter.im/hiccup01/enjoyable-mappings.svg)](https://gitter.im/hiccup01/enjoyable-mappings?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)  
 Created by [hiccup01](hiccup01.com)
