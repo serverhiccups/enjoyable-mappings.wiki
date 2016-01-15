@@ -12,3 +12,4 @@ Soo, you want to contribute? it's easy if you follow these easy steps!;
 * SteelSeries Stratus = SS
 * SteelSeries Stratus XL = SX
 * SteelSeries Stratus Nimbus = SN
+* Playstation 3 = PS
