@@ -12,5 +12,5 @@ Soo, you want to contribute? it's easy if you follow these easy steps!;
 ###  Supported Models
 * SteelSeries Stratus = SS
 * SteelSeries Stratus XL = SX
-* SteelSeries Stratus Nimbus = SN
+* SteelSeries Nimbus = SN
 * Playstation 3 = PS
